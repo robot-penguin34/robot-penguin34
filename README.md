@@ -6,6 +6,6 @@ I am a computerphile and love anything to do with code and most computer systems
 - Getting better at rust (slowly)
   - I write in many other languages too
 - finding a fine balance between manual work and ai (as a hobbyist)
-- a DEMON for markdown
+- I'm DEMON for markdown (I guess this isn't a project...)
 
 Check out my pinned projects!
