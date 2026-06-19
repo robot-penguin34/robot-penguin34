@@ -1,3 +1,7 @@
+Check out my main profile on codeberg: [ThePenguinMaster](https://codeberg.org/ThePenguinMaster)
+
+```
+// 
 Hi I'm `robot-penguin34`!
 
 I am a computerphile and love anything to do with code and most computer systems.
@@ -9,3 +13,4 @@ I am a computerphile and love anything to do with code and most computer systems
 - I'm DEMON for markdown (I guess this isn't a project...)
 
 Check out my pinned projects!
+```
